@@ -10,12 +10,12 @@ Instead of directly feeding audio into a speech recognition system, this project
 The pipeline performs the following tasks **in sequence**:
 
 1. 🌐 Automatically downloads an audio dataset if not already available  
-2. 📦 Extracts and organizes the dataset  
+2. 📦 Verifies and manages the audio dataset automatically (downloads if missing)
 3. 🎧 Reads audio files from the dataset  
 4. ✨ Applies detailed audio preprocessing  
 5. 💾 Saves cleaned audio separately  
 6. 📝 Converts cleaned audio into text (transcription)  
-7. 📂 Stores the final text output in organized files  
+7. 📂 Displays the final transcribed text after cleaning and normalization 
 
 This flow represents a **real AI preprocessing pipeline** rather than a simple demo.  
 
